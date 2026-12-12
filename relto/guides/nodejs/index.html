@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MLS virtual staging disclosure API for Node.js | RELTO</title><meta name="description" content="Read the disclosure placement and original-photo requirement before rendering a label. Keep a clean copy so the same photo can go to a different MLS."><link rel="canonical" href="https://hawkstackai.github.io/relto/guides/nodejs/"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "headline": "Find where a staging disclosure belongs with Node.js", "description": "Read the disclosure placement and original-photo requirement before rendering a label. Keep a clean copy so the same photo can go to a different MLS.", "url": "https://hawkstackai.github.io/relto/guides/nodejs/", "datePublished": "2026-12-12", "author": {"@type": "Organization", "name": "RELTO", "url": "https://relto.app/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Developer tools", "item": "https://hawkstackai.github.io/relto/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://hawkstackai.github.io/relto/guides/"}, {"@type": "ListItem", "position": 3, "name": "Node.js", "item": "https://hawkstackai.github.io/relto/guides/nodejs/"}]}]}</script><link rel="stylesheet" href="/relto/field.css"></head>
+<body><header><a class="brand" href="/relto/">RELTO <small>Developer tools</small></a><nav><a href="/relto/research/2026-q4/">Research</a><a href="/relto/guides/">Guides</a><a href="/relto/feed/">Updates</a><a href="/relto/connect/">Downloads</a></nav></header>
+<main><span class="eyebrow"><a href="/relto/guides/">Guides</a> / Node.js</span><h1>Find where a staging disclosure belongs with Node.js</h1><p class="intro">Read the disclosure placement and original-photo requirement before rendering a label. Keep a clean copy so the same photo can go to a different MLS.</p><p>No API key required. Send only the MLS name.</p>
+<h2>Install for Node.js 20 or later</h2><pre><code>npm install https://codeload.github.com/HawkStackAI/mls-imagery-policy-schema/tar.gz/4351be14632a14b257ed83eb99a0b0937ad2803f</code></pre>
+<h2>Inspect the destination before rendering</h2><p>Save as <code>check.mjs</code> and run <code>node check.mjs</code>. The second argument comes from your own listing destination. Comparing it with the response catches a wrong match.</p><pre><code>import { lookup } from &#x27;relto-mls-rules&#x27;
+
+async function inspect(name, id) {
+  try {
+    const a = await lookup(name)
+    if (a.review || a.candidates.length || !a.policy_snapshot_id ||
+        a.record?.board?.id !== id) return { next: &#x27;review&#x27; }
+    return {
+      next: &#x27;inspect sources&#x27;,
+      snapshot: a.policy_snapshot_id,
+      placements: a.record.requirements.placement,
+      original: a.record.requirements.originalImageRequired
+    }
+  } catch {
+    return { next: &#x27;review&#x27; }
+  }
+}
+console.log(await inspect(&#x27;Canopy MLS&#x27;, &#x27;canopy-mls&#x27;))</code></pre>
+<h2>Preserve all placement fields</h2><p>Keep the entire array. If a record lists both public and private remarks, selecting only the first drops an instruction. Treat an unknown original-photo requirement as a question for review. In JavaScript the string <code>"unknown"</code> is truthy, so check explicitly for <code>true</code> and <code>false</code>.</p><p>After validation, use <a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/4351be14632a14b257ed83eb99a0b0937ad2803f/docs/quickstart.md#draft-export-checklist">planExport</a> to compare draft flags with the record. Keep automatic publication disabled.</p>
+ <section><h2>Before you export</h2><p>Match the destination ID, validate the <a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/4351be14632a14b257ed83eb99a0b0937ad2803f/schema/policy-record.schema.json">record schema</a> and read the dated sources and exceptions. Hold unknowns and conflicts for review. A successful lookup cannot approve a listing.</p><p><a href="/relto/#canopy-mls">Try the interactive example</a> · <a href="https://relto.app/developers/mcp?utm_source=github_pages&amp;utm_medium=developer&amp;utm_campaign=nodejs">RELTO MCP documentation</a></p></section><h2>More integration guides</h2><p><a href="/relto/guides/python/">Python MLS rules API</a> · <a href="/relto/guides/n8n/">n8n and Postman MLS rules API</a></p></main><footer><span>Published by RELTO · December 12, 2026</span><a href="https://relto.app/mls-compliance/coverage">Board coverage ↗</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/issues">Report an error ↗</a></footer></body></html>
