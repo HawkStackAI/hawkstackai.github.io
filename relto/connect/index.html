@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Virtual staging integrations for Lightroom, WordPress and MLS workflows | RELTO</title>
+<meta name="description" content="Check MLS photo disclosure rules in Lightroom Classic, WordPress and staging workflows. Download integrations for Aryeo, Virtual Staging AI, Apply Design and Styldod.">
+<link rel="canonical" href="https://hawkstackai.github.io/relto/connect/"><script type="application/ld+json">{"name": "Virtual staging integrations for Lightroom, WordPress and MLS workflows | RELTO", "url": "https://hawkstackai.github.io/relto/connect/", "@context": "https://schema.org", "@type": "CollectionPage"}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#152b31;font:16px/1.5 system-ui,sans-serif}main,header,footer{width:min(1100px,92%);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:20px 0;border-bottom:1px solid #ccd4d3}a{color:#125d58;text-underline-offset:4px}header a{text-decoration:none;font-weight:600}.brand{letter-spacing:.12em;font-weight:850;font-size:21px;color:#122d34}.brand small{letter-spacing:0;font-size:13px;font-weight:500;border-left:1px solid #adbfbd;padding-left:14px;margin-left:8px}h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.05em;line-height:1.05;margin:32px 0 12px}h2{font-size:23px;line-height:1.25;letter-spacing:-.035em;margin:12px 0 16px}p{margin:8px 0 16px}.intro{max-width:760px;color:#446067}.grid{display:grid;grid-template-columns:4fr 6fr;gap:18px;margin:24px 0 18px}section{border:1px solid #d3dbd9;background:white;border-radius:16px;padding:24px;min-width:0}.eyebrow{font:700 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.11em;color:#476567}label{display:flex;align-items:center;gap:10px;margin:16px 0 0}select,button{font:inherit;color:inherit;border:1px solid #afc0bf;border-radius:8px;cursor:pointer;background:white;padding:10px 12px}select{display:block;width:100%;margin:6px 0 18px}input{width:20px;height:20px;accent-color:#076b59;flex-shrink:0}button{padding:7px 12px;font-size:14px;font-weight:600}button:hover,button[aria-pressed=true]{color:white;background:#135c54;border-color:#135c54}small{font-size:13px;color:#4e666c}ul{padding-left:21px;margin:8px 0 14px}li{margin:6px 0}summary{cursor:pointer;color:#155c57;font-weight:600}#badge{padding:4px 11px;border-radius:5px;background:#fff0ce;color:#744800;font-size:13px;font-weight:700}#badge[data-state=fix]{color:#8a3221;background:#fce6df}#badge[data-state=check_listing]{color:#125c47;background:#d8f4e7}#refs{font-size:14px;color:#365057;overflow-wrap:anywhere}.code{background:#102830;color:#e6f6f4;border:0}.code a{color:#90ead4}.code button{background:transparent;border-color:#597179}.code button[aria-pressed=true],.code button:hover{background:#d1f4e8;color:#0b4239}.tabs{display:flex;gap:6px;flex-wrap:wrap}.code h2{margin-top:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:18px;background:#0b1e25;border-radius:8px;font:14px/1.65 ui-monospace,monospace;color:#bbecd8}footer{padding:22px 0 40px;font-size:14px}.code p{font-size:14px;color:#bfd2d6}hr{border:none;border-top:1px solid #e0e7e6;margin:22px 0 14px}#issues{font-weight:600}#issues:empty,#steps:empty{display:none}
+@media(max-width:740px){.grid{grid-template-columns:1fr;gap:12px}section{padding:18px}.brand small{display:none}h1{margin-top:24px}.row{gap:9px}pre{font-size:13px;padding:12px}}
+
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr))}
+section{display:flex;flex-direction:column;align-items:flex-start}
+section p{color:#42595d;flex:1}
+.cta{display:inline-block;border-radius:8px;background:#115e52;color:white;text-decoration:none;padding:11px 16px;font-weight:650;font-size:15px}
+.cta:hover{background:#143d38}.code{margin:18px 0}.code a.cta{background:#b3f0d9;color:#0b302f}
+pre{max-width:100%;width:100%;margin:6px 0 16px}h1{max-width:900px}main{padding-top:26px}
+section .row{margin:6px 0 12px}.grid h2{font-size:24px}nav{display:flex;gap:18px;flex-wrap:wrap}
+</style></head><body><header><a class="brand" href="../">RELTO <small>Developer tools</small></a><nav><a href="../">Playground</a><a href="../packages/">Packages</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/tree/main/connect">GitHub ↗</a></nav></header>
+<main><span class="eyebrow">Integrations &nbsp; / &nbsp; Public beta 0.1.0</span>
+<h1>Check the MLS rules before you deliver staged photos.</h1>
+<p class="intro">Choose the destination MLS and flag misplaced labels or missing originals. Only the board name goes to RELTO for a lookup. No API key or photo upload required.</p>
+<div class="grid">
+<section><span class="eyebrow">For photographers</span><h2>Lightroom Classic</h2>
+<p>Unzip the folder and add it in Plug-in Manager. Run the manual checklist from the Library menu or export dialog. It never changes images or blocks export.</p>
+<a download class="cta" href="relto-lightroom-0.1.0.zip">Download Lightroom ZIP ↓</a></section>
+<section><span class="eyebrow">For brokerages</span><h2>WordPress</h2>
+<p>Upload the ZIP as a plugin. Add a shortcode block to display a checklist. Your server contacts RELTO and caches results for 15 minutes.</p>
+<code>[relto_rules board="bright-mls"]</code><br>
+<a download class="cta" href="relto-wordpress-0.1.0.zip">Download WordPress ZIP ↓</a></section>
+<section><span class="eyebrow">For developers</span><h2>Local export checks</h2>
+<p>Run Node.js 20+ on one job or a batch. Compare policy snapshots, keep a local review history and send unresolved cases to a reviewer.</p>
+<a download class="cta" href="relto-developer-0.1.0.zip">Download developer ZIP ↓</a></section>
+</div>
+<section class="code"><span style="color:#a7e2d1" class="eyebrow">Quick start &nbsp; / &nbsp; Node.js</span><h2>Test a draft from the unpacked folder</h2>
+<p>Try Bright MLS with a label on the photo and the original included. Expect a request to remove the label. The second command checks for changes since the saved baseline.</p>
+<pre>node connect/check.mjs bright-mls yes yes
+node connect/watch.mjs baseline.json</pre>
+<div class="row"><a href="baseline.json" download>Save baseline.json first ↓</a><a href="jobs.json" download>Sample batch ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/README.md">Integration guide ↗</a></div>
+<p>IDs &nbsp; bright-mls · crmls · beachesmls · canopy-mls · har</p></section>
+<div class="grid">
+<section><span class="eyebrow">Staging and delivery</span><h2>Vendor adapters</h2><p>Use Virtual Staging AI, Apply Design and Styldod events before release. Aryeo's delivery event supports an audit afterward.</p>
+<p>BoxBrownie, REimagineHome, Virtual Staging Solutions, HDPhotoHub, Spiro and Tonomo can use the shared job file. You supply the export data.</p>
+<a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/README.md#event-adapters">See event examples ↗</a></section>
+<section><span class="eyebrow">Automation</span><h2>Import a workflow</h2><p>Run n8n manually with a Canopy MLS example. Make performs a lookup. Zapier accepts board, label and original fields.</p>
+<div class="row"><a href="n8n.json" download>n8n ↓</a><a href="make.json" download>Make ↓</a><a href="zapier.txt" download>Zapier ↓</a></div>
+<div class="row"><a href="../packages/relto.postman_collection.json" download>Postman ↓</a><a href="rapidapi.openapi.json" download>OpenAPI example ↓</a></div></section>
+<section><span class="eyebrow">Agent discovery</span><h2>Connect an assistant</h2>
+<p>Merge one config into the existing settings. On ChatGPT or Claude clients supporting custom MCP connectors, use https://relto.app/api/mcp and request only check_board_rule.</p>
+<div class="row"><a href="gemini.json" download>Gemini CLI</a><a href="cursor.json" download>Cursor</a><a href="windsurf.json" download>Windsurf</a><a href="cline.json" download>Cline</a><a href="openclaw.json" download>OpenClaw</a></div>
+<a href="https://github.com/HawkStackAI/skills">Install the agent skill ↗</a></section></div>
+<section class="code"><h2>Run a check in GitHub Actions</h2><p>Use this step in a Linux job with Node.js 20 or newer. A missing original or unresolved rule stops the step. Review the listing even if it passes.</p>
+<pre>- uses: HawkStackAI/mls-imagery-policy-schema@6ca12031d89e41da593aa5be67ac528420df5e80
+  with:
+    board: 'crmls'
+    label: 'no'
+    original: 'yes'</pre></section>
+<p class="intro">Independent beta tools. Host applications and vendor accounts still need testing in your environment. No endorsement, certification or automatic listing approval. Verify the sources and dates before publishing.</p></main>
+<footer><a href="SHA256SUMS.txt">SHA-256 checksums</a><a href="https://relto.app/mls-photo-rules-check-free?utm_source=github_pages&amp;utm_medium=integration">Check a photo ↗</a><a href="https://relto.app/privacy">Privacy</a></footer></body></html>

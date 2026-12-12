@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-12T07:18:59.308Z",
+  "snapshots": {
+    "bright-mls": "mls-policy/bright-mls/97520922f50143a2",
+    "crmls": "mls-policy/crmls/41a3df12b3620e63",
+    "beachesmls": "mls-policy/beachesmls/85687c73179ed23e",
+    "canopy-mls": "mls-policy/canopy-mls/48202c15ef6c54c3",
+    "har": "mls-policy/har/c58654440e6449a8"
+  },
+  "alerts": []
+}
