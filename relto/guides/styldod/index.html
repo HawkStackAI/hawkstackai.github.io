@@ -12,7 +12,7 @@ for (const draft of await loadMatchedDrafts(event.job)) {
   const result = await checklist(draft.board, draft)
   await storeForReview(draft, result)
 }</pre>
- <div class="row"><a href="/relto/connect/relto-developer-0.1.0.zip">Download developer kit ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/kit.mjs">Inspect implementation ↗</a></div></section>
+ <div class="row"><a href="/relto/connect/relto-developer-0.1.1.zip">Download developer kit ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/kit.mjs">Inspect implementation ↗</a></div></section>
  <h2>What to keep locally</h2><p>After resolving a partial failure, use fresh export tokens for replacements. Send only the selected board name to RELTO. Never pass image links, delivery addresses or customer IDs to the lookup.</p>
  <h2>Test before rollout</h2><p>Build a completed order with two successful images and one error. The helper should stop before generating review tasks. Repeat with all images complete and compare the output count to the order manifest.</p><p>From the kit root, run <code>node connect/test.mjs</code> for synthetic event checks. Then test real events in your own sandbox.</p>
  <p><strong>Read the result.</strong> A <code>fix</code> needs a corrected draft. A <code>review</code> needs source or destination verification. A <code>check_listing</code> still requires a check of wording, placement, originals and the final listing.</p>

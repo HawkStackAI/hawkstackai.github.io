@@ -11,7 +11,7 @@ const event = webhook(&#x27;vsai&#x27;, rawBody, signature, secret)
 const draft = await findVariation(event.job, event.key)
 if (!draft) throw Error(&#x27;Unmatched variation&#x27;)
 const result = await checklist(draft.board, draft)</pre>
- <div class="row"><a href="/relto/connect/relto-developer-0.1.0.zip">Download developer kit ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/kit.mjs">Inspect implementation ↗</a></div></section>
+ <div class="row"><a href="/relto/connect/relto-developer-0.1.1.zip">Download developer kit ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/kit.mjs">Inspect implementation ↗</a></div></section>
  <h2>What to keep locally</h2><p>The adapter accepts the done event for a staging variation and returns a key containing both IDs. Deduplicate atomically per account in your application. Keep the original and the clean staged file. Do not fetch a callback URL merely because it appeared in an event.</p>
  <h2>Test before rollout</h2><p>Send two different completed staging variations for one render, then retry the first. Store two unique review results, one per variation. A failed render or altered signature must never reach the release step.</p><p>From the kit root, run <code>node connect/test.mjs</code> for synthetic event checks. Then test real events in your own sandbox.</p>
  <p><strong>Read the result.</strong> A <code>fix</code> needs a corrected draft. A <code>review</code> needs source or destination verification. A <code>check_listing</code> still requires a check of wording, placement, originals and the final listing.</p>
