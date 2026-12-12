@@ -11,7 +11,7 @@ const event = applyDesign(renderId, statusResponse)
 const draft = await findExport(event.job)
 if (!draft) throw Error(&#x27;Unmatched render&#x27;)
 const result = await checklist(draft.board, draft)</pre>
- <div class="row"><a href="/relto/connect/relto-developer-0.1.0.zip">Download developer kit ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/kit.mjs">Inspect implementation ↗</a></div></section>
+ <div class="row"><a href="/relto/connect/relto-developer-0.1.1.zip">Download developer kit ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/kit.mjs">Inspect implementation ↗</a></div></section>
  <h2>What to keep locally</h2><p>Treat the poll response as job state only. Store the original next to the clean output in your own system and set the original flag from the actual export package. Recheck if the destination changes.</p>
  <h2>Test before rollout</h2><p>An in-progress response should stay in the queue. A failed job should stop. For a completed CRMLS draft with no original, expect a fix request. Adding the original still leaves its placement for listing review.</p><p>From the kit root, run <code>node connect/test.mjs</code> for synthetic event checks. Then test real events in your own sandbox.</p>
  <p><strong>Read the result.</strong> A <code>fix</code> needs a corrected draft. A <code>review</code> needs source or destination verification. A <code>check_listing</code> still requires a check of wording, placement, originals and the final listing.</p>

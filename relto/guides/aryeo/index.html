@@ -14,7 +14,7 @@ await storeForReview(draft, result)
 // In your separate delivery listener
 const event = webhook(&#x27;aryeo&#x27;, rawBody, signature, secret)
 await queueAudit(event.job, event.key)</pre>
- <div class="row"><a href="/relto/connect/relto-developer-0.1.0.zip">Download developer kit ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/kit.mjs">Inspect implementation ↗</a></div></section>
+ <div class="row"><a href="/relto/connect/relto-developer-0.1.1.zip">Download developer kit ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/kit.mjs">Inspect implementation ↗</a></div></section>
  <h2>What to keep locally</h2><p>Store the reviewed destination, draft settings and snapshot before sending. Compare that record with the delivered listing in your own system. An audit should flag discrepancies for a reviewer without editing a live listing.</p>
  <h2>Test before rollout</h2><p>Replay the same signed delivery activity twice and deduplicate on its activity ID. The audit should run once. Check that it never triggers another delivery. A wrong signature should stop before queueing.</p><p>From the kit root, run <code>node connect/test.mjs</code> for synthetic event checks. Then test real events in your own sandbox.</p>
  <p><strong>Read the result.</strong> A <code>fix</code> needs a corrected draft. A <code>review</code> needs source or destination verification. A <code>check_listing</code> still requires a check of wording, placement, originals and the final listing.</p>
