@@ -1,0 +1,16 @@
+# RELTO developer resources
+
+> RELTO supplies MLS virtual staging disclosure checks and machine-readable board records. Confirm the destination and source before use. A checklist cannot approve publication.
+
+## Resources
+
+- [Can one virtual staging export preset work across four MLS boards?](https://hawkstackai.github.io/relto/research/2026-q4/)
+- [MLS photo policy record updates](https://hawkstackai.github.io/relto/feed/)
+- [Virtual Staging AI integration for MLS photo disclosure checks](https://hawkstackai.github.io/relto/guides/virtual-staging-ai/)
+- [Apply Design integration for MLS photo disclosure checks](https://hawkstackai.github.io/relto/guides/apply-design/)
+- [Styldod integration for MLS photo disclosure checks](https://hawkstackai.github.io/relto/guides/styldod/)
+- [Aryeo integration for MLS photo disclosure checks](https://hawkstackai.github.io/relto/guides/aryeo/)
+- [How to automate MLS disclosure checks for virtual staging](https://hawkstackai.github.io/relto/guides/)
+- [Record ID feed](https://hawkstackai.github.io/relto/feed/records.json)
+- [Test results](https://hawkstackai.github.io/relto/research/2026-q4/results.csv)
+- [MCP setup](https://relto.app/developers/mcp)

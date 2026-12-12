@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MLS photo policy record updates | RELTO</title><meta name="description" content="Subscribe to changes in the RELTO snapshots for BeachesMLS, Bright MLS, Canopy MLS, CRMLS and HAR. A changed identifier signals a record revision. Check the underlying rule before changing your product."><link rel="canonical" href="https://hawkstackai.github.io/relto/feed/">
+<link rel="alternate" type="application/atom+xml" title="MLS record updates" href="https://hawkstackai.github.io/relto/feed/atom.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "MLS photo policy record updates", "url": "https://hawkstackai.github.io/relto/feed/", "description": "Subscribe to changes in the RELTO snapshots for BeachesMLS, Bright MLS, Canopy MLS, CRMLS and HAR. A changed identifier signals a record revision. Check the underlying rule before changing your product.", "datePublished": "2026-12-12", "publisher": {"@type": "Organization", "name": "RELTO", "url": "https://relto.app/"}}</script><link rel="stylesheet" href="/relto/field.css"></head>
+<body><header><a class="brand" href="/relto/">RELTO <small>Developer tools</small></a><nav><a href="/relto/research/2026-q4/">Research</a><a href="/relto/guides/">Guides</a><a href="/relto/feed/">Updates</a><a href="/relto/connect/">Downloads</a></nav></header>
+<main><span class="eyebrow">Machine-readable monitor</span><h1>MLS photo policy record updates</h1><p class="intro">Subscribe to changes in the RELTO snapshots for BeachesMLS, Bright MLS, Canopy MLS, CRMLS and HAR. A changed identifier signals a record revision. Check the underlying rule before changing your product.</p>
+<p><a class="cta" href="atom.xml">Subscribe with Atom ↗</a> &nbsp; <a href="records.json">Download JSON</a></p>
+<section><h2>What changed?</h2><p id="status">The first five entries mark the start of monitoring on December 12, 2026. Baselines are excluded from revision counts.</p><ul id="changes"></ul></section>
+<script type="module">
+fetch('records.json').then(r=>r.json()).then(data=>{
+const events=data.events.filter(e=>e.kind==='record_revision')
+document.querySelector('#status').textContent='Last recorded check · '+data.checkedAt.slice(0,10)+' UTC. '+events.length+' revisions since the five initial baselines.'
+for(const e of events.slice(0,20)){const item=document.createElement('li');item.textContent=e.observed.slice(0,10)+' · '+e.board+' · '+e.previous.split('/').pop()+' → '+e.current.split('/').pop();document.querySelector('#changes').append(item)}
+}).catch(()=>{})
+</script>
+<p>Target cadence · weekly. If a lookup fails, the last complete file remains available. Check the timestamp. A changed citation, wording correction or source status can change an ID without an MLS amendment.</p>
+<div class="note">HAR snapshot ending c58654440e6449a8 contains a known staging placement mismatch. Check the <a href="https://content.harstatic.com/mls/pdf/MLSRules.pdf#page=9">board rule</a> before use.</div>
+<h2>Check on your own schedule</h2><p>Unpack the <a href="/relto/connect/relto-developer-0.1.0.zip">developer kit</a> and save records.json beside its connect folder. Use Node.js 20+.</p>
+<pre>node connect/watch.mjs records.json &gt; current.json</pre>
+<p>Exit code 2 means a record needs attention. Inspect alerts before changing the baseline. No photos or listing details are needed. <a href="update.py">Inspect the feed builder</a>.</p></main>
+<footer><span>Published by RELTO · December 12, 2026</span><a href="https://relto.app/mls-compliance/coverage">Board coverage ↗</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/issues">Report an error ↗</a></footer></body></html>
