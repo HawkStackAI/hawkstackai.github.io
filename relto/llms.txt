@@ -4,6 +4,12 @@
 
 ## Resources
 
+- [MLS photo rules in n8n and Postman](https://hawkstackai.github.io/relto/guides/n8n/)
+
+- [MLS virtual staging disclosure API for Node.js](https://hawkstackai.github.io/relto/guides/nodejs/)
+
+- [MLS photo rules API in Python](https://hawkstackai.github.io/relto/guides/python/)
+
 - [Can one virtual staging export preset work across four MLS boards?](https://hawkstackai.github.io/relto/research/2026-q4/)
 - [MLS photo policy record updates](https://hawkstackai.github.io/relto/feed/)
 - [Virtual Staging AI integration for MLS photo disclosure checks](https://hawkstackai.github.io/relto/guides/virtual-staging-ai/)
