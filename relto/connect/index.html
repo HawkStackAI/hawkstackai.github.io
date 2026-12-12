@@ -12,7 +12,7 @@ section p{color:#42595d;flex:1}
 .cta:hover{background:#143d38}.code{margin:18px 0}.code a.cta{background:#b3f0d9;color:#0b302f}
 pre{max-width:100%;width:100%;margin:6px 0 16px}h1{max-width:900px}main{padding-top:26px}
 section .row{margin:6px 0 12px}.grid h2{font-size:24px}nav{display:flex;gap:18px;flex-wrap:wrap}
-</style></head><body><header><a class="brand" href="../">RELTO <small>Developer tools</small></a><nav><a href="../">Playground</a><a href="../packages/">Packages</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/tree/main/connect">GitHub ↗</a></nav></header>
+</style><link rel="alternate" type="application/atom+xml" href="/relto/feed/atom.xml" title="RELTO record changes"></head><body><header><a class="brand" href="../">RELTO <small>Developer tools</small></a><nav><a href="../">Playground</a><a href="../packages/">Packages</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/tree/main/connect">GitHub ↗</a></nav></header>
 <main><span class="eyebrow">Integrations &nbsp; / &nbsp; Public beta 0.1.0</span>
 <h1>Check the MLS rules before you deliver staged photos.</h1>
 <p class="intro">Choose the destination MLS and flag misplaced labels or missing originals. Only the board name goes to RELTO for a lookup. No API key or photo upload required.</p>
@@ -33,7 +33,7 @@ section .row{margin:6px 0 12px}.grid h2{font-size:24px}nav{display:flex;gap:18px
 <pre>node connect/check.mjs bright-mls yes yes
 node connect/watch.mjs baseline.json</pre>
 <div class="row"><a href="baseline.json" download>Save baseline.json first ↓</a><a href="jobs.json" download>Sample batch ↓</a><a href="https://github.com/HawkStackAI/mls-imagery-policy-schema/blob/main/connect/README.md">Integration guide ↗</a></div>
-<p>IDs &nbsp; bright-mls · crmls · beachesmls · canopy-mls · har</p></section>
+<p>HAR users should check Rule 1.25.1 in the photo description section before relying on the current lookup. <a href="/relto/feed/">See the snapshot alert</a>.</p><p>IDs &nbsp; bright-mls · crmls · beachesmls · canopy-mls · har</p></section>
 <div class="grid">
 <section><span class="eyebrow">Staging and delivery</span><h2>Vendor adapters</h2><p>Use Virtual Staging AI, Apply Design and Styldod events before release. Aryeo's delivery event supports an audit afterward.</p>
 <p>BoxBrownie, REimagineHome, Virtual Staging Solutions, HDPhotoHub, Spiro and Tonomo can use the shared job file. You supply the export data.</p>
@@ -51,5 +51,5 @@ node connect/watch.mjs baseline.json</pre>
     board: 'crmls'
     label: 'no'
     original: 'yes'</pre></section>
-<p class="intro">Independent beta tools. Host applications and vendor accounts still need testing in your environment. No endorsement, certification or automatic listing approval. Verify the sources and dates before publishing.</p></main>
+<p class="intro">Independent beta tools. Host applications and vendor accounts still need testing in your environment. No endorsement, certification or automatic listing approval. Verify the sources and dates before publishing.</p><p><a href="/relto/guides/">Vendor guides</a> · <a href="/relto/research/2026-q4/">MLS export study</a> · <a href="/relto/feed/">Policy updates</a></p></main>
 <footer><a href="SHA256SUMS.txt">SHA-256 checksums</a><a href="https://relto.app/mls-photo-rules-check-free?utm_source=github_pages&amp;utm_medium=integration">Check a photo ↗</a><a href="https://relto.app/privacy">Privacy</a></footer></body></html>

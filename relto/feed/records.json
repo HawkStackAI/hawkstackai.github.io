@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-12T07:18:59.308Z",
+  "snapshots": {
+    "bright-mls": "mls-policy/bright-mls/97520922f50143a2",
+    "crmls": "mls-policy/crmls/41a3df12b3620e63",
+    "beachesmls": "mls-policy/beachesmls/85687c73179ed23e",
+    "canopy-mls": "mls-policy/canopy-mls/48202c15ef6c54c3",
+    "har": "mls-policy/har/c58654440e6449a8"
+  },
+  "events": [
+    {
+      "board": "har",
+      "observed": "2026-12-12T07:18:59.308Z",
+      "kind": "baseline",
+      "previous": null,
+      "current": "mls-policy/har/c58654440e6449a8"
+    },
+    {
+      "board": "canopy-mls",
+      "observed": "2026-12-12T07:18:59.308Z",
+      "kind": "baseline",
+      "previous": null,
+      "current": "mls-policy/canopy-mls/48202c15ef6c54c3"
+    },
+    {
+      "board": "beachesmls",
+      "observed": "2026-12-12T07:18:59.308Z",
+      "kind": "baseline",
+      "previous": null,
+      "current": "mls-policy/beachesmls/85687c73179ed23e"
+    },
+    {
+      "board": "crmls",
+      "observed": "2026-12-12T07:18:59.308Z",
+      "kind": "baseline",
+      "previous": null,
+      "current": "mls-policy/crmls/41a3df12b3620e63"
+    },
+    {
+      "board": "bright-mls",
+      "observed": "2026-12-12T07:18:59.308Z",
+      "kind": "baseline",
+      "previous": null,
+      "current": "mls-policy/bright-mls/97520922f50143a2"
+    }
+  ]
+}

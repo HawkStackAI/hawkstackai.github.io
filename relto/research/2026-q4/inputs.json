@@ -1,0 +1,203 @@
+[
+  {
+    "record": {
+      "schemaVersion": "0.1.0",
+      "board": {
+        "id": "beachesmls",
+        "name": "BeachesMLS",
+        "state": "FL"
+      },
+      "effectiveDate": {
+        "date": "2026-04-16",
+        "certainty": "confirmed"
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "type": "primary_rulebook",
+          "citation": "BeachesMLS Rules and Regulations (updated April 16, 2026)",
+          "url": "https://static1.squarespace.com/static/5dd6e5c4baf69652ee450b55/t/6a8f04638ed8a64e2c0584a0/1787757667767/BeachesMLS%2BRules%2Band%2BRegulations%2B2026.pdf",
+          "retrieved": "2026-10-28"
+        },
+        {
+          "type": "board_staff_confirmation",
+          "citation": "BeachesMLS Compliance, Rule 3.2.2a",
+          "url": null,
+          "retrieved": "2026-11-02"
+        }
+      ],
+      "requirements": {
+        "disclosureRequired": true,
+        "placement": [
+          "public_remarks",
+          "photo_description"
+        ],
+        "placementDetail": "Rule 3.2.2: the disclosure must appear within the first 180 characters of public remarks, and staged photos are identified in the photo description. Rule 3.2.2a prohibits text on the photo itself.",
+        "originalImageRequired": "unknown",
+        "onImageText": "prohibited"
+      },
+      "confirmation": {
+        "status": "confirmed",
+        "by": "BeachesMLS Compliance",
+        "date": "2026-11-02",
+        "method": "email"
+      },
+      "conflicts": [],
+      "exceptions": [],
+      "supersededBy": null
+    },
+    "policy_snapshot_id": "mls-policy/beachesmls/85687c73179ed23e"
+  },
+  {
+    "record": {
+      "schemaVersion": "0.1.0",
+      "board": {
+        "id": "bright-mls",
+        "name": "Bright MLS",
+        "state": "PA"
+      },
+      "effectiveDate": {
+        "date": "2026-07-22",
+        "certainty": "confirmed"
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "type": "primary_rulebook",
+          "citation": "Rules Governing Use of Bright’s Services (effective July 22, 2026)",
+          "url": "https://www.brightmls.com/rules",
+          "retrieved": "2026-09-27"
+        },
+        {
+          "type": "board_staff_confirmation",
+          "citation": "Bright MLS Accuracy and Policy Department, Appendix D, § 8; Appendix C, § 3.A",
+          "url": null,
+          "retrieved": "2026-11-09"
+        }
+      ],
+      "requirements": {
+        "disclosureRequired": true,
+        "placement": [
+          "public_remarks",
+          "private_remarks"
+        ],
+        "placementDetail": null,
+        "originalImageRequired": false,
+        "onImageText": "prohibited"
+      },
+      "confirmation": {
+        "status": "confirmed",
+        "by": "Bright MLS Accuracy and Policy Department",
+        "date": "2026-11-09",
+        "method": "email"
+      },
+      "conflicts": [],
+      "exceptions": [],
+      "supersededBy": null
+    },
+    "policy_snapshot_id": "mls-policy/bright-mls/97520922f50143a2"
+  },
+  {
+    "record": {
+      "schemaVersion": "0.1.0",
+      "board": {
+        "id": "crmls",
+        "name": "CRMLS",
+        "state": "CA"
+      },
+      "effectiveDate": {
+        "date": "2026-01-01",
+        "certainty": "confirmed"
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "type": "primary_rulebook",
+          "citation": "Digitally Altered Image Guidance & FAQs (CRMLS Rule 11.5.2)",
+          "url": "https://kb.crmls.org/knowledgebase/digitally-altered-image-guidance-faqs/",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "type": "board_staff_confirmation",
+          "citation": "CRMLS Compliance, Rule 11.5.2",
+          "url": null,
+          "retrieved": "2026-11-02"
+        },
+        {
+          "type": "board_publication",
+          "citation": "MLS Citation Policy & Schedule of Fines (effective July 10, 2026): Rule 11.5.2, warning first, $250 fine, two days to correct after a Warning Notice",
+          "url": "https://go.crmls.org/wp-content/uploads/2026/07/MLS-Citation-Policy-7.10.26-1.pdf",
+          "retrieved": "2026-11-30"
+        }
+      ],
+      "requirements": {
+        "disclosureRequired": true,
+        "placement": [
+          "photo_description",
+          "adjacent_to_image"
+        ],
+        "placementDetail": null,
+        "originalImageRequired": true,
+        "onImageText": "unknown"
+      },
+      "confirmation": {
+        "status": "confirmed",
+        "by": "CRMLS Compliance",
+        "date": "2026-11-02",
+        "method": "email"
+      },
+      "conflicts": [],
+      "exceptions": [],
+      "supersededBy": null
+    },
+    "policy_snapshot_id": "mls-policy/crmls/41a3df12b3620e63"
+  },
+  {
+    "record": {
+      "schemaVersion": "0.1.0",
+      "board": {
+        "id": "canopy-mls",
+        "name": "Canopy MLS",
+        "state": "NC"
+      },
+      "effectiveDate": {
+        "date": "2026-09-01",
+        "certainty": "confirmed"
+      },
+      "status": "confirmed",
+      "sources": [
+        {
+          "type": "primary_rulebook",
+          "citation": "Canopy MLS Rules and Regulations (revised September 2026)",
+          "url": "https://apps.carolinarealtors.com/files/Canopy%20MLS%20Rules%20and%20Regulations.pdf",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "type": "board_staff_confirmation",
+          "citation": "Canopy MLS Compliance, Rule 1.18.1",
+          "url": null,
+          "retrieved": "2026-10-31"
+        }
+      ],
+      "requirements": {
+        "disclosureRequired": true,
+        "placement": [
+          "on_image"
+        ],
+        "placementDetail": "Canopy MLS Compliance confirmed the disclosure label must be on the image itself; a disclosure only in a caption or supplemental text is not sufficient.",
+        "originalImageRequired": true,
+        "onImageText": "permitted"
+      },
+      "confirmation": {
+        "status": "confirmed",
+        "by": "Canopy MLS Compliance",
+        "date": "2026-10-31",
+        "method": "email"
+      },
+      "conflicts": [],
+      "exceptions": [],
+      "supersededBy": null
+    },
+    "policy_snapshot_id": "mls-policy/canopy-mls/48202c15ef6c54c3"
+  }
+]
