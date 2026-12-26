@@ -2,6 +2,7 @@
 Review the generated diff. Changes flag record revisions only. Never infer a policy amendment.
 """
 from pathlib import Path
+from html import escape
 from datetime import datetime,timezone
 import json,re,sys,xml.etree.ElementTree as ET
 HOME=Path(__file__).resolve().parent
@@ -65,10 +66,36 @@ def atom(state):
         ET.SubElement(item,'link',href=URL+'records.json')
         add(item,'summary',('Previous '+e['previous']+'. ' if e['previous'] else '')+'Observed '+e['current']+'. Check the source before inferring a rule change.')
     return ET.tostring(root,encoding='utf-8',xml_declaration=True)
+def render_index(template, state):
+    """Expose the same observation to browsers and clients without JavaScript."""
+    validate_history(state)
+    changes = [e for e in state['events'] if e['kind'] == 'record_revision']
+    stamp = escape(state['checkedAt'], quote=True)
+    count = len(changes)
+    label = 'revision' if count == 1 else 'revisions'
+    status = (f'<time datetime="{stamp}">{stamp[:10]} UTC</time> · '
+              f'{count} {label} since the five initial baselines.')
+    rows = []
+    for event in changes[:20]:
+        previous = event['previous'].split('/')[-1]
+        current = event['current'].split('/')[-1]
+        name = escape(NAMES[event['board']])
+        date = escape(event['observed'][:10])
+        rows.append(f'<li>{date} · {name} · {previous} → {current}</li>')
+    start, end = '<!-- monitor:start -->', '<!-- monitor:end -->'
+    if template.count(start) != 1 or template.count(end) != 1 or template.index(start) >= template.index(end):
+        raise ValueError('Missing or ambiguous monitor section')
+    block = (f'<p id="status">Last recorded check · {status}</p>'
+             f'<ul id="changes">{"".join(rows)}</ul>')
+    return template.split(start)[0] + start + block + end + template.split(end)[1]
+
 if __name__=='__main__':
     f=HOME/'records.json'
     state=advance(json.loads(f.read_text()),json.loads(Path(sys.argv[1]).read_text()))
+    page=HOME/'index.html'
+    html=render_index(page.read_text(encoding='utf-8'),state)
     xml=atom(state)
     ET.fromstring(xml)
     f.write_text(json.dumps(state,indent=2)+'\n')
     (HOME/'atom.xml').write_bytes(xml)
+    page.write_text(html,encoding='utf-8')
